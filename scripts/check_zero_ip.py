@@ -136,7 +136,7 @@ _SUBJECT = (
     "(?:zones?|metriek(?:en)?|metrics?|indicator(?:en|s)?|thema(?:'s|s)?|themes?|"
     "elementen|elements?|cadans(?:en)?|cadences?|cycli|cycles?|connecties|connections?|"
     "lagen|layers|acties|actions?|bevindingen|findings?|waarnemingen|observations?|"
-    "correcties|corrections?|interventions?|interventies?|patroon|patterns?|categoriekleuren|borden|boards?)"
+    "correcties|corrections?|patroon|patterns?|categoriekleuren|borden|boards?|interventions?|interventies?)"
 )
 _WINDOW = "[^.\\n|]{0,30}?"
 _FLAGS = re.IGNORECASE | re.ASCII
